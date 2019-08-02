@@ -1,0 +1,14 @@
+Welcome to the Deeplearning-Resources wiki!
+
+## Different Models
+* Image segmentation using LinkNet and Unet - encoder/decoder networks - <br/>
+    https://github.com/rekon/Smoke-semantic-segmentation/tree/linknet-implementation
+## Basics of Deep Learning
+* Coursera Deep learning specialization videos
+    * Course 1 - https://www.youtube.com/playlist?list=PLkDaE6sCZn6Ec-XTbcX1uRg2_u4xOEky0
+    * Course 2 - https://www.youtube.com/playlist?list=PLkDaE6sCZn6Hn0vK8co82zjQtt3T2Nkqc
+    * Course 3 - https://www.youtube.com/playlist?list=PLkDaE6sCZn6E7jZ9sN_xHwSHOdjUxUW_b
+    * Course 4 - https://www.youtube.com/watch?v=ArPaAX_PhIs&list=PLkDaE6sCZn6Gl29AoE31iwdVwSG-KnDzF
+    * Course 5 - https://www.youtube.com/watch?v=Q8ys8YnDRXM&list=PL1w8k37X_6L_s4ncq-swTBvKDWnRSrinI
+* Lecture Notes Geff. Hinton's 
+   * http://www.cs.toronto.edu/~tijmen/csc321/lecture_notes.shtml
