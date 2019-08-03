@@ -13,3 +13,7 @@ Welcome to the Deeplearning-Resources wiki!
 * Loss functions - https://gombru.github.io/2018/05/23/cross_entropy_loss/
 * Lecture Notes Geff. Hinton's 
    * http://www.cs.toronto.edu/~tijmen/csc321/lecture_notes.shtml
+
+
+## NLP
+* Spacy https://explosion.ai/blog/spacy-pytorch-transformers
