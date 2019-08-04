@@ -17,3 +17,12 @@ Welcome to the Deeplearning-Resources wiki!
 
 ## NLP
 * Spacy https://explosion.ai/blog/spacy-pytorch-transformers
+
+## Attention Model:
+* Q&A model: https://towardsdatascience.com/nlp-building-a-question-answering-model-ed0529a68c54
+* XLnet https://towardsdatascience.com/what-is-xlnet-and-why-it-outperforms-bert-8d8fce710335
+* XLNet https://github.com/zihangdai/xlnet
+* BiDAF- https://arxiv.org/abs/1611.01603
+
+## Interesting Places to observe
+* SquAD Benchmark : https://rajpurkar.github.io/SQuAD-explorer/
