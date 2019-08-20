@@ -18,6 +18,7 @@ Welcome to the Deeplearning-Resources wiki!
 ## NLP
 * Spacy https://explosion.ai/blog/spacy-pytorch-transformers
 * Facebook PyText - https://ai.facebook.com/blog/open-sourcing-pytext-for-faster-nlp-development/
+* standford course : http://web.stanford.edu/class/cs224n/
 ## Attention Model:
 * Q&A model: https://towardsdatascience.com/nlp-building-a-question-answering-model-ed0529a68c54
 * XLnet https://towardsdatascience.com/what-is-xlnet-and-why-it-outperforms-bert-8d8fce710335
