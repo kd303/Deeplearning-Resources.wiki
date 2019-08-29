@@ -13,6 +13,12 @@ Welcome to the Deeplearning-Resources wiki!
 * Loss functions - https://gombru.github.io/2018/05/23/cross_entropy_loss/
 * Lecture Notes Geff. Hinton's 
    * http://www.cs.toronto.edu/~tijmen/csc321/lecture_notes.shtml
+## Engineering 
+* Distributed training framework  https://github.com/horovod/horovod
+* ToNy - GPU support on Yarn : https://github.com/linkedin/TonY
+* Distribution strategy Tensor flow : https://www.tensorflow.org/beta/guide/distribute_strategy
+* Basics of Parallel GD : https://joerihermans.com/ramblings/distributed-deep-learning-part-1-an-introduction/
+
 
 
 ## NLP
